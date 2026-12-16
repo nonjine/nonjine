@@ -9,18 +9,32 @@
 
 <p align="center"><img src="assets/pulse.svg" width="100%" alt="Animated monochrome divider"></p>
 
-<h3 align="center">About</h3>
-
-<p align="center">Software engineering student at ITMO University.<br>
-Exploring algorithms, low-level programming and software development.</p>
+<h3 align="center">About me</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C-eeeeee?style=flat-square&amp;logo=c&amp;logoColor=171717" alt="C">
-  <img src="https://img.shields.io/badge/C%2B%2B-eeeeee?style=flat-square&amp;logo=cplusplus&amp;logoColor=171717" alt="C++">
-  <img src="https://img.shields.io/badge/Python-eeeeee?style=flat-square&amp;logo=python&amp;logoColor=171717" alt="Python">
+  Software engineering student at ITMO University.<br>
+  Interested in understanding how software works, from the fundamentals to the systems built on top of them.
+</p>
+
+<h3 align="center">Languages</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C-eeeeee?style=for-the-badge&amp;logo=c&amp;logoColor=171717" alt="C">
+  &nbsp;
+  <img src="https://img.shields.io/badge/C%2B%2B-eeeeee?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=171717" alt="C++">
+  &nbsp;
+  <img src="https://img.shields.io/badge/Python-eeeeee?style=for-the-badge&amp;logo=python&amp;logoColor=171717" alt="Python">
+</p>
+
+<h3 align="center">Current focus</h3>
+
+<p align="center">
+  <b>Algorithms &amp; Data Structures</b> — problem solving &amp; complexity<br>
+  <b>Systems Programming</b> — memory, pointers &amp; low-level fundamentals<br>
+  <b>Software Engineering</b> — clean code &amp; software design
 </p>
 
 <p align="center"><img src="assets/pulse.svg" width="100%" alt="Animated monochrome divider"></p>
 
-<p align="center"><b>F O R W A R D &nbsp; T O &nbsp; T H E &nbsp; S T A R S</b></p>
+<p align="center"><img src="assets/stars.svg" width="400" alt="Forward to the stars"></p>
 <p align="center"><sub>Still figuring things out.</sub></p>
