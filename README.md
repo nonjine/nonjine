@@ -1,57 +1,36 @@
-# Rayzen
+<h1 align="center">R A Y Z E N</h1>
+<p align="center"><sub>SOFTWARE ENGINEERING &nbsp; / &nbsp; ITMO UNIVERSITY</sub></p>
 
 <p align="center">
   <img src="https://i.pinimg.com/1200x/06/6f/a2/066fa2cb37aa563522fa6c1f0760d172.jpg" width="100%" alt="Profile banner">
-</p> 
+</p>
 
 <p align="center"><i>Somewhere between curiosity and creation.</i></p>
 
-### Software Development · ITMO University
+<p align="center"><img src="assets/pulse.svg" width="100%" alt="Animated red divider"></p>
 
-*Forward to the stars.*
+## 01 / About
 
----
+Software engineering student at ITMO University. Exploring computer science, algorithms, and the art of building software.
 
-## Description
+## 02 / Technologies
 
-**Red. White. Black.**
+<p>
+  <img src="https://img.shields.io/badge/C-252525?style=flat-square&amp;logo=c&amp;logoColor=E0E0E0" alt="C">
+  <img src="https://img.shields.io/badge/C%2B%2B-252525?style=flat-square&amp;logo=cplusplus&amp;logoColor=E0E0E0" alt="C++">
+  <img src="https://img.shields.io/badge/Python-252525?style=flat-square&amp;logo=python&amp;logoColor=E0E0E0" alt="Python">
+  <img src="https://img.shields.io/badge/Luau-252525?style=flat-square&amp;logo=lua&amp;logoColor=E0E0E0" alt="Luau">
+  <img src="https://img.shields.io/badge/Git-252525?style=flat-square&amp;logo=git&amp;logoColor=B84A4A" alt="Git">
+</p>
 
-A computer science student exploring code, algorithms, and software development.
+## 03 / Current focus
 
-## Technologies
-
-![Python](https://img.shields.io/badge/Python-252525?style=flat-square&logo=python&logoColor=C9C9C9)
-![C++](https://img.shields.io/badge/C%2B%2B-252525?style=flat-square&logo=cplusplus&logoColor=C9C9C9)
-![Git](https://img.shields.io/badge/Git-252525?style=flat-square&logo=git&logoColor=C9C9C9)
-
-| Technology | Focus |
-|:---|:---|
-| Python | Fundamentals and problem solving |
-| C++ | Algorithms and data structures |
-| Git | Version control |
-
-## Currently Learning
-
-- Algorithms and data structures
+- Algorithms & data structures
 - Software engineering
-- Writing cleaner code
+- Low-level programming
+- Game development
 
-## A Small Experiment
+<p align="center"><img src="assets/pulse.svg" width="100%" alt="Animated red divider"></p>
 
-```python
-def seek_knowledge():
-    while True:
-        study()
-        practice()
-        improve()
-```
-
-## GitHub Records
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nonjine&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=B84A4A&text_color=C4C4C4&icon_color=B84A4A)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nonjine&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=B84A4A&text_color=C4C4C4)
-
----
-
-<sub>Still figuring things out.</sub>
+<p align="center"><b>F O R W A R D &nbsp; T O &nbsp; T H E &nbsp; S T A R S</b></p>
+<p align="center"><sub>Still figuring things out.</sub></p>
