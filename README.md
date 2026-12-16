@@ -2,7 +2,7 @@
 <p align="center"><sub>SOFTWARE ENGINEERING &nbsp; / &nbsp; ITMO UNIVERSITY</sub></p>
 
 <p align="center">
-  <img src="assets/banner1.png" width="100%" alt="Profile banner">
+  <img src="assets/banner2.PNG" width="100%" alt="Profile banner">
 </p>
 
 <p align="center"><i>Somewhere between curiosity and creation.</i></p>
