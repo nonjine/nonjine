@@ -7,16 +7,20 @@
 
 <p align="center"><i>Somewhere between curiosity and creation.</i></p>
 
-<p align="center"><img src="assets/pulse.svg" width="100%" alt="Animated red divider"></p>
+<p align="center"><img src="assets/pulse.svg" width="100%" alt="Animated monochrome divider"></p>
+
+<h3 align="center">About</h3>
+
+<p align="center">Software engineering student at ITMO University.<br>
+Exploring algorithms, low-level programming and software development.</p>
 
 <p align="center">
-  <img src="assets/profile-panel.svg" width="100%" alt="About: Software engineering student at ITMO University, exploring computer science and building software. Current focus: algorithms and data structures, low-level programming, software engineering, game development.">
-</p>
-<p align="center">
-  <img src="assets/technology-panel.svg" width="100%" alt="Technologies: C, C++, Python, Luau, Git">
+  <img src="https://img.shields.io/badge/C-eeeeee?style=flat-square&amp;logo=c&amp;logoColor=171717" alt="C">
+  <img src="https://img.shields.io/badge/C%2B%2B-eeeeee?style=flat-square&amp;logo=cplusplus&amp;logoColor=171717" alt="C++">
+  <img src="https://img.shields.io/badge/Python-eeeeee?style=flat-square&amp;logo=python&amp;logoColor=171717" alt="Python">
 </p>
 
-<p align="center"><img src="assets/pulse.svg" width="100%" alt="Animated red divider"></p>
+<p align="center"><img src="assets/pulse.svg" width="100%" alt="Animated monochrome divider"></p>
 
 <p align="center"><b>F O R W A R D &nbsp; T O &nbsp; T H E &nbsp; S T A R S</b></p>
 <p align="center"><sub>Still figuring things out.</sub></p>
