@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="232" viewBox="0 0 800 232" role="img" aria-labelledby="title desc">
+  <title id="title">About and current focus</title>
+  <desc id="desc">Software engineering student at ITMO University. Exploring computer science and the art of building software. Current focus: algorithms and data structures, low-level programming, software engineering, game development.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1"><stop stop-color="#18191d"/><stop offset="1" stop-color="#101115"/></linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#fff" stroke-opacity=".025"/></pattern>
+  </defs>
+  <rect x=".5" y=".5" width="799" height="231" rx="12" fill="url(#background)" stroke="#34353b"/>
+  <rect x="418" y="1" width="381" height="230" rx="12" fill="url(#grid)"/>
+  <path d="M418 24V208" stroke="#33343a"/>
+  <path d="M28 0H134" stroke="#b84a4a" stroke-width="2"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" letter-spacing="2" fill="#dc7777">
+    <text x="28" y="35">ABOUT</text><text x="445" y="35">CURRENT FOCUS</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="28" y="79" font-size="29" font-weight="700" fill="#f3f3f5">Software engineering</text>
+    <text x="28" y="110" font-size="25" font-weight="500" fill="#b9bbc2">student at ITMO.</text>
+    <g fill="#a2a4ad" font-size="18">
+      <text x="28" y="156">Exploring computer science</text>
+      <text x="28" y="181">and the art of building software.</text>
+    </g>
+    <g fill="#e1e2e6" font-size="19">
+      <text x="468" y="78">Algorithms &amp; data structures</text>
+      <text x="468" y="116">Low-level programming</text>
+      <text x="468" y="154">Software engineering</text>
+      <text x="468" y="192">Game development</text>
+    </g>
+  </g>
+  <g fill="#b84a4a"><rect x="445" y="66" width="8" height="8" rx="1"/><rect x="445" y="104" width="8" height="8" rx="1"/><rect x="445" y="142" width="8" height="8" rx="1"/><rect x="445" y="180" width="8" height="8" rx="1"/></g>
+  <circle cx="771" cy="29" r="3" fill="#dc7777"><animate attributeName="opacity" values="1;.35;1" dur="4s" repeatCount="indefinite"/></circle>
+</svg>
